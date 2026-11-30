@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-11-29T18:26:56.825Z",
+  "lastUpdated": "2026-11-30T23:03:32.997Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "stories": [
+        {
+          "title": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
+          "summary": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It Futurism",
+          "category": "ai",
+          "source": "Futurism",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkpRb3lvaklOX29aTURWeWhrTDNNOVJVR2FsczlfVUhQVG1lU3hfaDlVNElGemJZSVRfQVFIR3pVN0s1X2R4bkExQ2RMeVA5bTNEYUdKcE1fLURHQVdwWm5yN21DSTFHTElxVEtwZ3NUS05nREdycWxxdEZnWGcxeEpJRE8wMnR2R2lGRkdR?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Nov 30, 2026"
+        },
+        {
+          "title": "Los Alamos National Laboratory Stands Up Office Of Biology And Biotechnology To Strengthen National Impact",
+          "summary": "Los Alamos National Laboratory Stands Up Office Of Biology And Biotechnology To Strengthen National Impact Los Alamos Reporter",
+          "category": "biotech",
+          "source": "Los Alamos Reporter",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYkV4VFpsdzEtampXczZoSjBHdFFJYVBvWXdJZ2t0ZW5pMWVjSTNXSmJNV0FPdFk5U3lnaVQ3LUdOTzJRcGszdXZQWkt0bHZTUzl6WTFPTTFsejUwUWdFZTVMdzFuR3FXYVpWWDBXeGtNcWpabm9kVWtEU1FqNU1WZ2JCX3hiX0h1cDAxSnVWNGdZMVlhNXFDdU5BbE5HRWUyRFpPYXdCVFI1b3dTYkpvZlBrMDYxV0EtNVAyNTBsT25YdXdBcXJVVlRxVXNCaGtNd25lT2k0ZHhrN0E4QjFaZjVn?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Nov 30, 2026"
+        },
+        {
+          "title": "China to restrict exports of robots and components from December 29 — Ars Technica",
+          "summary": "China to restrict exports of robots and components from December 29 — Ars Technica UA.NEWS",
+          "category": "robotics",
+          "source": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2p2RVVpZFEwdFg4bng5UXhQQ2VEMG5CZXoycnh1dDZwTGJsOHZMUHA4U1BRTk92ZFRlZ2NxM0ZPUUI2TkZ2STJGNWRUakMteFFndU4zaUdhNlBSQnFUd01wdmNtbnpEVnc2cUVkcm1QNDBoNlRKNzdMbXJWN0s5azFGQXpPVEZUUGkwbklRQkZGa2x3OURtbWktVjBMZG1jRnAtb0tn?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Nov 30, 2026"
+        },
+        {
+          "title": "South Korea ruling party proposes semiconductor tax dividends",
+          "summary": "South Korea ruling party proposes semiconductor tax dividends upi",
+          "category": "frontier",
+          "source": "upi",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckxGVExxLUlCdG10SndzQTBjMjZfUnpUQ0g5ekN6cU1lTDczZmJISThrU1dOTHRKYW1TM1FGVUQ5aGJYenJiTjhGbFVYckc4WmRpa1p3Q0NKaWU3a2xDaW51WXloOXVpbGN3ZjM1VGFsZWQwM0ZWdVFITUFCNmZsaENlWVpjcVgxb25OLUpsQTFZRE1hTGdkSGlCTdIBoAFBVV95cUxOa3JfbUdYQndjUnZEaHc2TWhrSENSTXA1cThpUnZ3anp0dW44T2JReXNiUFB0ZUNwZ2JiWmZiaVJoZWpLRWpQOGdYXzV2NXROWVd2MS1VczBTVXh6R2dFRnBkM0VlVFVBSjktYUpqLThQNmJCSjFsZkFBVW80V0x4dU4xN3hNdUxFcnR3RHV5M0NOVDl4Wkw2akpKd2QxWDJN?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Nov 30, 2026"
+        },
+        {
+          "title": "Focused On The U.S. Government, Quantum Space Claims Momentum",
+          "summary": "Focused On The U.S. Government, Quantum Space Claims Momentum Aviation Week",
+          "category": "frontier",
+          "source": "Aviation Week",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTnp1dGVOX3hWZXJfcUtuRnVFMTJjd1FYdXVWVF9JeEN1Vko5TDhtc1ZpaFQxbVJqTjRob09xSTVBZDFhSU5DcTA5Y0xFd0htbHpMTUFPSTc3eHJaYlJIVy1qVXl2WmF5cEJJTk1PLTRnb1hKbXV5cG9OX1k4WjVhcTZaWUFoM0tRRkdJdmh4UTJkVTZhSDJyWDh1SG5wRWFQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Nov 30, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "stories": [
