@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-03T12:13:24.552Z",
+  "lastUpdated": "2026-12-04T10:30:16.885Z",
   "days": [
+    {
+      "date": "2026-12-04",
+      "stories": [
+        {
+          "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+          "summary": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks The Globe and Mail",
+          "category": "ai",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYVlSXzFiMnlWVV9OM1A0NGs0QTRtSUlpNkowQlpudGhaWkJldkJIVEZaanhRaTlSaDF3Yldvb09GRFgwZ0NtQ1FxdDZkZUhWbXluZXExOXNQS2xyZDU5aWtBb0pBYjZ3YjN3bWJtaUZ5NnRJSDBidFgxZE1pUWU3WFdzS1prRm5zTDJSVkZhcmFiZmZfUnhJWDVTMnk4TWF3WjdvVTQtUlFGWXhrNmJHVnFWSGJkQ19fWjZMRjZXbmFxMnFoeVozaWd4b1RFSkxtT051SWdralhja0RVMUdJYzJTaTFZUzcwYTJOM2JNUWhDa3oxQTVXUkZ3SnpST0M4ZG53?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 4, 2026"
+        },
+        {
+          "title": "Gilead expands AI drug-discovery partnership with Genesis in a USD 1.3 billion deal",
+          "summary": "Gilead expands AI drug-discovery partnership with Genesis in a USD 1.3 billion deal Spherical Insights",
+          "category": "biotech",
+          "source": "Spherical Insights",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjlPNUhCUVJ5Sm1fdHVEdk1iUFEtNUYwdWpkMXFpeGNkdGFOdDZ3UVIwcFJiY1BuN3c4SGczSzNpd00tSG9iR1oyeWI3aWFjQ1NHbUdIYS1jd2MtX1dFR1FOV2VLZmJyYXhsT29HXzlyNFlhc2JmREhTbk81RXVQSmhRckpLQnpVdFhuXy1qaWxIMUFfaEJJa3JfVnVOS1BJS0pfMHRRZG1aT0FJMVQ3a2JVNk9VWkNtMFpVc2hDRQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 4, 2026"
+        },
+        {
+          "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+          "summary": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics Electronics Weekly",
+          "category": "robotics",
+          "source": "Electronics Weekly",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY0htbEdNclFVQnlLcHppMERaS25tdzY3S0tiZ0RxTkVqYjk4U0oyQl9DQm5KNDdmZjg2X3ZrT0JENUJ2VHhwXzZDam1QQkU0dXlsd095MU1wWXhzWFZlSzlkRXZVYktvREM1ekllQk5MNGhYdW1zMl9YN21RdklDN3IwbHE3cXE1R1B3QmozQVlnbmVKTi04MlI5UVJLMnBqSU5aOUtRXzhyZDF1bmxlV09sSnl1TjNDaVBOVzY5S0RzZkw0MDRGY1lqNElJU1E?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 4, 2026"
+        },
+        {
+          "title": "Quantum skyrmion topology outlives entanglement",
+          "summary": "Quantum skyrmion topology outlives entanglement Nature",
+          "category": "frontier",
+          "source": "Nature",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KMzExODNsWmxQM0h6dWV6a19vUlBQUFhwWldCMEt2Y0tlR2E2WU51UlF6UndGRnY4SmNqRHlHRkhnemVUQzFKdXlxSUFSVjFEb212bHV3UEZhUmJOb2l3?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 4, 2026"
+        },
+        {
+          "title": "Romania’s AI minister says the EU must speed up quantum-safe encryption",
+          "summary": "Romania’s AI minister says the EU must speed up quantum-safe encryption The Next Web",
+          "category": "frontier",
+          "source": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MUFh2ZHpYZ285SUxrTmtfeVhMc0ZWVXR5eWE3X3BWTmR3NFFxRkFSakU2X3JtcHhGOEVfMldKOEhJVF9WaWhlZWotVll4ZnJBSlBidjBfVC04enNDTTJHaExnSFNLdUdzMmUxVEpuSjUzRkpOaS10ckg4dnMtdw?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 4, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "stories": [
