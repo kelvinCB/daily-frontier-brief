@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-05T18:35:05.726Z",
+  "lastUpdated": "2026-12-06T18:27:22.148Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "title": "Font of knowledge: The free tech trying to beat AI at its own game",
+          "summary": "Font of knowledge: The free tech trying to beat AI at its own game SMH.com.au",
+          "category": "ai",
+          "source": "SMH.com.au",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSS1rdnpQT2VBQng3UkNRWEFJbk95aEYyeV83ZDlTS05LQ1N0MHh0elBadW9FalpYS3NvY3poZUJPYjF3UGw5Y0YxeGY1dHRhZGJpRlFLUGVOa1FPU21oaWJqRkRLRnZmNDIweFlkYmlMb2JPZ0RoVFNINnc3RzFYRjU2TjJPQndGZWR5SEppN09VNmVZWkVXcm02TC1CYy1GUDRZdGZmS25JcndBcXk3RW9MWDBzcjE0dDRVWkdibXlpT2FoOUJaQzg0Q28?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 6, 2026"
+        },
+        {
+          "title": "AI modelling ‘could help biotechs prioritise first clinical indication’",
+          "summary": "AI modelling ‘could help biotechs prioritise first clinical indication’ Laboratory News",
+          "category": "biotech",
+          "source": "Laboratory News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmNPb0VqNkxFRWtZZHA4X0drTUR3VnpuclZSSmJNNWVnem5PZ1h3djJ6dWFGUDB4M0FWRUNiUThlNS1PdHZlYm9rc3kwYWRfTF80M0I3X1U1VE50OXlLT1VrdWg2TzVEMDRwc09hYkZQV1dxMllLM1pOYUNrQjh3TGVCblBLSGZISGlVYUJPLW5jbzZQZS1r?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 6, 2026"
+        },
+        {
+          "title": "Georgia air force complex to host new drone, robotics partnership - WSB-TV",
+          "summary": "Georgia air force complex to host new drone, robotics partnership WSB-TV",
+          "category": "robotics",
+          "source": "WSB-TV",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzJVYlJvLURMWkFBUkRlb1RKWG43eUNBdXdlWnJQOXpZcnVKNTdUSW02U0FUckplRzVLZkJIOVZYY0hSN0dSc0g0aXFCLVdWbzFoTWtNaHBFaEhYOUdtT1F1eGY0d0NyaDZDbUwwRUVEczcxM3owMXcwcG9jYUhKTlU3WGZBdzVGVlBaVF9wV3l6eW1RdHZxdDdCcXI5dHdMbDhYUC1fYnR6cDl0eE9UcFZXWFR5OUxZeTl3SE16WdIB0wFBVV95cUxOT2k5V3FxSnBTcEF2N081LU1vYlBxaUlMT2FUN2FQeXBuSElBSFdvZThuZXZscElsejRJQ2Q4NG02N3phaFNxbE96cnZFU25KNHVhRzZ5STk0dW1VSjVsejNmaVk1SlRBTWhOYWFnZ2QyZTIzSm9tMGFXYjQ5eWJ3QnAwaXhHNVdkeEVIQjl3ejJhcmJRdzVzQ2hoNi1jV2ZKVFMzam5aZkJaNFA4Q2tvUnoweGcyUlA1Tl9rUXYyYmszRnlXaGtmblNZaTBOSndfdE5R?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 6, 2026"
+        },
+        {
+          "title": "Zcash Lab Rejects Coinholder Vote on Quantum Fixes, Says Engineers Hold the Reins",
+          "summary": "Zcash Lab Rejects Coinholder Vote on Quantum Fixes, Says Engineers Hold the Reins BigGo Finance",
+          "category": "frontier",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92LUJLWmhvNkZTUmYyN0pqSmNGWTJqSzhOSEZubzNqRjFtMDRJamdDNDZiRDFOdllfaHpENWVPaXVuRkRLY2N1VmNrNVNiTExmd1pHNXVXQmMtVF9MeEdwRXctbVR2aTc5dmtvdm1YcWxsdGxYRWc?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 6, 2026"
+        },
+        {
+          "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+          "summary": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11 Security Affairs",
+          "category": "ai",
+          "source": "Security Affairs",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlphZ3o2NGwtNXBrOVNoWEQ3VXd6QjZzbjU0bDJYSzhyUDZIMjdRRDgyMUFCLV9vUlVhaTdlek56VUlPaFpqbjNvTldXNFJxUkFfS0lNMU93cDdBcl9ackRHWE9NWXFYd1Y4amx6SHprNXFIZ3YxcHctT2JBR19jSzlOSVFaOUM5U0k4ekVIbE04RmRDTEdwMDNRdTXSAaIBQVVfeXFMT005VktKcHpiUHl1NE5uZEJGYVJ6VzJnV014US1ZZ1VLTG1TQjE4RGkxc0kwZmJhSXppblRYdzNOSS1HdlJ5TF9iSzdDTGl4NW1odzVOR3lNZzVlajdCc0RhMG1KbWxnbTRYRHJJcGtMSVZFam5TSnhnbmZUUEw4RWs3T3VXSWRVMHVuUHhZdVY5NEpfOGdhUmRIOXREeFR3ZkRn?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 6, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "stories": [
