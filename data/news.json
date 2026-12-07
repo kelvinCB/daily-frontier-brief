@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-06T18:27:22.148Z",
+  "lastUpdated": "2026-12-07T23:30:30.153Z",
   "days": [
+    {
+      "date": "2026-12-07",
+      "stories": [
+        {
+          "title": "Anthropic gets a bruising ESG rating",
+          "summary": "Anthropic gets a bruising ESG rating Corporate Knights",
+          "category": "ai",
+          "source": "Corporate Knights",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHpna3pqYzFJTVFETWNHR1NranBZNGd1OTRCZmI5X1ZSZDItQWo3T1Q0WnNTeThlSG9TMGZYR3VQcExTaXZmSTcxUGdJVzU5dWZkUXZzUnduTmhyX0hYY1RLM1ZvbUdFRnZ3RlNiMTBpT3R1VGVfcUY3NEJqbk1JdWVLaU1pQUlCLUdnand5T2lFVVYx?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 7, 2026"
+        },
+        {
+          "title": "Pittsburgh Pharmacy Earns First AABB Cell and Gene Therapy Accreditation",
+          "summary": "Pittsburgh Pharmacy Earns First AABB Cell and Gene Therapy Accreditation Wisevoter",
+          "category": "biotech",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWFYNmp4Yk5mMFA1a0JwQlhwR0VnVmk2MGR0X1Nab1MzWTEyaEdjdnNMVXFVXzIxMi1qQVZUWGRMbjM1WjNnS2Z0VTM4VnlaS3RrQVI2SzVaUDA4bEdncGY1cWdUMkpFNS1aT3c3OE91RHZnQmpGcngwM1pBWlhISlhYTXczZFRoSW8xX3RXSnh6ck1vT192YnRwWHlMeHpQNVdwUU9ydkh6U0U?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 7, 2026"
+        },
+        {
+          "title": "Ex-NASA robotics chief: Keep safety-critical physical AI on the robot, not the network",
+          "summary": "Ex-NASA robotics chief: Keep safety-critical physical AI on the robot, not the network Fierce Network",
+          "category": "robotics",
+          "source": "Fierce Network",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWV5M3h1eDJ3bnBzRDJjQ3VDeWExekpiQW5oZjRIWG92bEwxV21TZDJ0RUdXaTd4TklTU3Z1M3VnNTRham5ndS1rYlN1ZC1mS3AxVUE0Ylg2czV0LV96Y3l0eUJvVlhXc1U1dGI4Nk1jNS1RUFNNNzREcldaUU5HbGd5Zlh0VERSaXBrODRoQ0MtVTdZZE1jcF82aHFtUEQtWFpWYllSekllTFFuV0JF?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 7, 2026"
+        },
+        {
+          "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
+          "summary": "Bitcoin Developers Unveil Post-Quantum Upgrade Design The Defiant",
+          "category": "frontier",
+          "source": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTdaUXBaTXRWMEpudUxkdW4tVWxtZ2dubnRTbEUwbkg4b2tOdU1ZVVFDRzN6c2ItZ28tTUxtYlktdnJtd3pFS1dkUEd5WDVzcnBIZzRaZ0ZZcmFrWmgtX3JMazRERmNWcGJQN0ZENUhTMENvZ2FQdzJaT2Y5NTZrT2p5Z1VJTjFYSndvX3UzTDRhT1E?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 7, 2026"
+        },
+        {
+          "title": "Two men pursue pilot dreams after sickle cell gene therapy",
+          "summary": "Two men pursue pilot dreams after sickle cell gene therapy CBS News",
+          "category": "biotech",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWhIbFA2ME1reWQ1Uk85dXVGM3dmdWlGT0Rka0JsU3hSeU5rRE92Tm5teVRtLUpXZVByLXpyRUdrT3JTYUhYaV9SdTZlOTN2RW5EUklkZndjZENMWXZMa1BWcmJYX1VLcHI2TFhTbmFzNXNzaHJwS0F0NENNV09aWFBXQXVDT0VXRlFnQWowei1jUXJlOGFTWDJKbHdvQQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 7, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "stories": [
