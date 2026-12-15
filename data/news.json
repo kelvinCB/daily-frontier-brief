@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-14T10:30:24.644Z",
+  "lastUpdated": "2026-12-15T07:15:34.566Z",
   "days": [
+    {
+      "date": "2026-12-15",
+      "stories": [
+        {
+          "title": "AI 2.0 Conference Set to Bring Together Global Leaders Shaping the Next Era of Artificial Intelligence",
+          "summary": "AI 2.0 Conference Set to Bring Together Global Leaders Shaping the Next Era of Artificial Intelligence EIN News",
+          "category": "ai",
+          "source": "EIN News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQejhsN29vQV9lYjg0Ml9vTEtwNjd1S1lVYkNDSjVMTnBvSnVxNnZQUW5IaGtmdDFtQ3Jnc2tvR3k0OU9MNFFKa2lWeHQxdEVYTlQxZDRqQndKWFlLUGxUc0xDZWlUc3pBdEFUbWJoTFBTSHc3dDhLNWJ6UXlFRU95bWMxdzBJdTJWRmJ4YlBVN1RIQjB3OWVkaGh5TzNjcEs4ZGVmc2hrem1DeGNxNnR4NWNobU9ucjhoTnJVejU0RUV1UlBEcWtSM29BZkUwWEk5b21VZnFvdFI0ZVBV?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 15, 2026"
+        },
+        {
+          "title": "What Does Avecho Biotechnology's Insomnia Trial Progress Mean for Its Drug Delivery Platform (ASX:AVE)?",
+          "summary": "What Does Avecho Biotechnology's Insomnia Trial Progress Mean for Its Drug Delivery Platform (ASX:AVE)? Kalkine",
+          "category": "biotech",
+          "source": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdU11bkZkWnFCaUNzdml1ZEFwOEFuMmZKVDdqa0x1OU80b0FTY2VvVGhvQmtLVHJBT1h2ekw1bmtCRS1jbkR6eFNOdUtJck54Z19qLUlZdC1TcjNoX09QSktsNXUtZ0h3RV92XzZSU1l0eTJmNUxHWC1wbzBaLWJfdGM0cmpUNEZXdUF2UmZXdUo5d1NFcjZRaklUZkFGYkdPdkI5MVlOQU9pbTZFSlBBMGtBcnJlR2VjeDZHT0NFcDhFY2RXNWNvX0MwV0pvQTBEWF9wTXhB?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 15, 2026"
+        },
+        {
+          "title": "SERES Launches Physical AI Brand AIROB, Deploys Humanoid Robots in Super Factory",
+          "summary": "SERES Launches Physical AI Brand AIROB, Deploys Humanoid Robots in Super Factory Gasgoo",
+          "category": "robotics",
+          "source": "Gasgoo",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPakNWb3ZrV1RERk41RlFGVEp1SllJTHJPX094eUNMV2RCaDF0ZExhZHZaSE8zcTZnek1acmhVMTVPYkEtWUx2RDFHcER6alVZZFNLdzNzR2x6dVIwa1RmSEtsdkF4dG5kT1hsSFVtVDd3LV92blBqUVF2NmZnSVpPNG90SV9TMDctQW1XNlk5NjlpSkdZSEFBM2h6VVlrQzh4TVV5d0p6V3pjZGFKSUVOSW9Wc2ZCZDVvb0p4bU9fYlN2dkJfQjdrdTE4U2ZaRGtxaU40Z2ppSWM?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 15, 2026"
+        },
+        {
+          "title": "Quantum computers are now closer than ever to being useful – and dangerous",
+          "summary": "Quantum computers are now closer than ever to being useful – and dangerous New Scientist",
+          "category": "frontier",
+          "source": "New Scientist",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamQ2ZmtNTk5McjRBUTVfNlhMSUUzNmxKa2NjZTh5TEpWRnpoUG9SVWUxbi1kVU13dnlUVm1MbGI0ZjBPNzFCNU9LV21pSWpOdEQ3WTdhVUY1QTY2MnZvSGl5bXNzam9JU1RJek5tVzBVVGNBblZKTjBEdUd4b2M5QTdTUmtjVUhJZVhGdFBfTlEtTDVxWnd2SmtCNG5oeHphSTlfSHQyT2V1YXNVU1M5LUN4elRYV0Zkbmc?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 15, 2026"
+        },
+        {
+          "title": "Humanoid robot concept active drives rare earth permanent magnet sector stronger, Zhenghai Magnetic Material and China Rare Earth Nonferrous lead the gains [SMM Flash]",
+          "summary": "Humanoid robot concept active drives rare earth permanent magnet sector stronger, Zhenghai Magnetic Material and China Rare Earth Nonferrous lead the gains [SMM Flash] Shanghai Metals Market",
+          "category": "robotics",
+          "source": "Shanghai Metals Market",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNUm1ncW1iV1FkSVFqRmtRUGZvTnloc29uN2Rtc2FkaVV5aTZrWnVKTTZSWjRtTmM0VnVCcGF6Vi0xdXBOOVlKUjJORG5lQk5MZTN2NFdZV19uNkNmYllyRU9kR2dILWpMNk9rN0Ffa3RiTnJKQkhsN0JfWkpMMEFILVdoakxUakFJc2NpY1BoblllNi1qRExibkcya2FiNjlreWxtWUdDSFl2Y045dGpRNUNVcDE0WlcwUUd5bWtuT1E3Z1lGWUh6NG1saHprZmZ5RVg5RUZoVWZNbXI1R2hzY2dRWkQ2ellXRUlRZkc0cEN4T2dHbll5YlNQQVFqQXJIZjk5M25COGR1Y2pMajVuamsyZEhBNElSMnJqOHhLMk5sWkNJUGoxTTlzMXNxbjRRWnp4SklUc1k4emNjQkdJYXhJYkFHd1VZOGNjYVljUjVlWnM3ZmI4T0Qxbw?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 15, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "stories": [
