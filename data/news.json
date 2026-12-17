@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-16T19:44:59.617Z",
+  "lastUpdated": "2026-12-17T16:12:17.118Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "title": "Google Launches Gemini Live Duplex 1, AI Model That Can See, Listen And Speak At Once",
+          "summary": "Google Launches Gemini Live Duplex 1, AI Model That Can See, Listen And Speak At Once NDTV Profit",
+          "category": "ai",
+          "source": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWExXOFVOV0E4eXVJT3dBVGowSXNYdV9zUGdmdnk0dTdrc3JwSnNIeHVqLVZfdmtsRkZ5WmM2UGh0cTdrZDFsb0xCR1B4QXV2aGxFQmhua1Y1YUZ0b0x4VmZUSW1pN241MWtUX2NoQkFJMDJRRGNBT2VXUjlTLWJTaXVCYmdPYUVFUFNJbFdVRnRrUzV2RllxLWhSVEs5U2dMUEVOSmYtWTRiam1HTEh6RmxxSWNURG1YSUxic3BhX0NOSWhIOTJUNHlR?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 17, 2026"
+        },
+        {
+          "title": "Vision remains 100x better three years after gene therapy",
+          "summary": "Vision remains 100x better three years after gene therapy Penn Medicine",
+          "category": "biotech",
+          "source": "Penn Medicine",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT0pGdklWdl9qUTFOVGp6RHRCc3pTb2s3Z1lNempJMi1pRFhGVXY2aVVFeU5fZU03TjlBdUIzODE4UFJkRlFZcm1oTGNrcWxJeDRZYTlVeG93WWlpLVN4WVlNbTdCNW1KZW9ha3FhdndOYjRzeTgxejlCRklfLUZDRm8yeXlTeGhJVUlZMjdsRC1DaG5oQUE?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 17, 2026"
+        },
+        {
+          "title": "How to win your first customers in robotics",
+          "summary": "How to win your first customers in robotics The Robot Report",
+          "category": "robotics",
+          "source": "The Robot Report",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc0x2QXVlOE1TZVo4ajREcmIxYzRjUDlxenk3dXM3U2NvQjdNYXZHYnBFUDNGa3RBSzBYaFh1V0hPY1VCWGFuTUpUdUFYdHMzZTZGZ0lzY3p0VjBHSnZSNDg2dy1xQnhvVU4wZGlEOXpNbC1PbGZmWk1rOVlWNExfSQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 17, 2026"
+        },
+        {
+          "title": "Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality",
+          "summary": "Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality The Defiant",
+          "category": "frontier",
+          "source": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1FqdEYtdldfSnd2YWJjRzJpVEh5SnFPQnFQS1VTd1psNlh0UUNEeUx3Qkh5cjBCdWpfVmFHUTlrZVlrcGJqcUtwXzB2TkhIMmNGay1WNmNhZUpMUHA4aWU4QjlzdDV2SnktVXRXcnhSZDVsYnJqZzZ1b0dEUXl0ekJBMmpkWHhhWThnaS14Y2JjVWxfSFd4eGtVMA?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 17, 2026"
+        },
+        {
+          "title": "QuantumCT purchases $15m gate-model quantum computer from D-Wave",
+          "summary": "QuantumCT purchases $15m gate-model quantum computer from D-Wave Data Center Dynamics",
+          "category": "frontier",
+          "source": "Data Center Dynamics",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkdoS1VvME1uZWVGQ1JYeU5KUVdjSUxScVkxajNBYUlqWXpiT05MTF94U3Q5YS1LMkt5OVlMS3dwLTJXcmVNNVVWdHhTSUpxdEl6NWU5OGRlSEtKNm1QYjhxREgyaF9sN3VxVmRKbnlhYzRDWE83RVJvXzRVWGtaaUVOOXFINGtELVZXbEl6blFDYkVRcHAtSlc5dTBQVmhqQzh6ZVBJV2FRTmM?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 17, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "stories": [
