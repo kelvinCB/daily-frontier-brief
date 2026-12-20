@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-19T15:18:55.170Z",
+  "lastUpdated": "2026-12-20T15:30:27.376Z",
   "days": [
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "Artificial Intelligence in Travel & Tourism: Inside the Operational Shift",
+          "summary": "Artificial Intelligence in Travel & Tourism: Inside the Operational Shift Tehran Times",
+          "category": "ai",
+          "source": "Tehran Times",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXg4Rm1xUmFwMW5SS0YyWGZBdWF5RjRESXhwVVFPaXZJTnFhVVVFeVo3enphUDJzcWZFR2tUZlo0cW5BMV9fa2RfTE1rZkw2Z0Q5TTRreFhuTEI3LWdFTWI4elVxWEp3anR3THR0OGNDWHB3QngwazVLNzFraGQtVUdIV0NTWjdoc0hzdUc3d20xQ3NRQ0gwdWp1Zk5jbjI5d05GdmRmZw?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 20, 2026"
+        },
+        {
+          "title": "Engineered Dendritic Cells Eliminate Solid Tumors in Mouse Models",
+          "summary": "Engineered Dendritic Cells Eliminate Solid Tumors in Mouse Models 재경일보",
+          "category": "biotech",
+          "source": "재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51N3Z5eVVMbmw5UWctM3dMZlViRFlrNzNXWU52bGllZjdETENqV1A0VHVERTBDbjZITUxBMXV1UDBGbEhLVVVVWElDWFNMM3dZOHJBNHc2SzJlb3hublVDX2Jn?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 20, 2026"
+        },
+        {
+          "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
+          "summary": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing Robotics & Automation News",
+          "category": "robotics",
+          "source": "Robotics & Automation News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUJ1NW1jcFE4SkJ5dTJfQ3MwVl9DbW11Z19qNlhJV21vSXh5b196cXFfUkpoWmYzQllFZk9KUzRXYUpvQWZxTkdDdXp6b3RYenZZN2FUSHFWOHhmcXJqcEM4c2Q0OTUwbEJpVHpObWRMb2ZvOFVpWENBVEwxSUE0UExWY01EbHQ2V2pheDNYay1NMTVpZWFleTgzMk1SM0tob2ktMDBZa0lCaDg0WWVnNzE4aXNlczVmVjlIYg?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 20, 2026"
+        },
+        {
+          "title": "Funds flow in, but Indian voice AI startups face a reliability test",
+          "summary": "Funds flow in, but Indian voice AI startups face a reliability test Business Standard",
+          "category": "ai",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaEtUMU1HOTh1dU52ZXptZmZDTEVnUHVkTVJFS3REWjdJVlQ5MFhrU29Od1piY3hnRFp4aDlrUVVvSVY0UThsUlRid0VwaXFGRWpHSHBCU1N1enZSN1pXNU81N25NRnR6T21BdVItNzFvazZvU3BZNWVlc1U2QzlLQVBKazRqbWthOHV6ckg5WWxWZG1BLTc4SGd2ODg3UVdNWmE4YlN0X1B1b3F2Z1ZfZTVHQkpYQUxjcE1jcDhxRkRCUE8waDVHWnlHZUg2VzlHYWo2eGpKUnBlcEJkZFRrNVVfaGFrdTJvN3hB0gHwAUFVX3lxTFBOTFNEZ2tCc25zeW9MRmdaa0tnb0p2ZDhXOGxaTzUxVzBQX3p0RFZLU1hZWkpxWEtsSkJBUG5XSDVWY1BBb3VpT1F0aTZrVC1MMHZXdFlkU2ZuUmJ4NVhCV2VsMldkQVRhTmk0OWUxeHNCc1hJUzlCbDF6VzNCOU5KTVpaMUwtR2hVa2F4eER4NkpJS3F3WngxSjRUcXZqVTBWTXh4TEFVQl9MQU1veDhvRHZiY25JMG5HczJYbEFSSUFtWDVKV2VBdXBNTnl3d3ZmS1N1SVo5STJqNGc1V3c5Y1dEVXE3RmdZWUs1bGxhWA?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 20, 2026"
+        },
+        {
+          "title": "AI engineers cash in on salary premiums as global hiring slows down",
+          "summary": "AI engineers cash in on salary premiums as global hiring slows down Business Standard",
+          "category": "ai",
+          "source": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUF9uUWFKZXVzSkVOSnFiMHB3eE5mV0F4S2Z1eGpYYTNFeGNjRmhkOEhwYUNWR0dCUUxKb1JLdkF1RkVOSndINjN0ZWs3TXFpQ0o5WmJ0aEkwYTVQMEZLTU1QeUtCbUVZZnJBNk9TaTk5UTA5U1F2TzNuc1ppaF9rREswRmtYaHNSbWZwYnJhQTc0Q0NOMm1wTDdLYUVubGZmS3VyOTJJcUxncDJ6LWc4MEYxOTN2ejRsOGRaR1g0Y0EtYlRaVWRZUzBSalZvR3ByQjdvNDRYeVhKTjVvSEpQNnk4cE5IemdaZ2FaX9IB8gFBVV95cUxPejFzdmFiRzFZRlNRcTdGbUFxZTFteDFjUWdWaDVsaUhMMVZBRG9QY2RUczg0cGVaVHRhU3VLUU1vZ2stQUFHM2JPdUJVYXJ5NVNOZXB2MjczNmxLUlAwWjA4d0FZT3FPdnFsdTE4VlFzbmdiOG1MUU9HdXY2YzB4YXlKN2txdzEyRzJ6NFZIRjZEaUhnME9ZQ0lyZDNOdGJHd25aV1pqU1Y0QUpUMW5mWWg0X1BCenl3bEg1RTdlYXREWWlfVjJFdE5ITF94YU9GZ3M2ZENhTUM2U0ZadXA4NkFHSm1ES3FUa29LSGtKLXlHZw?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 20, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "stories": [
