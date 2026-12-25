@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-24T16:58:36.890Z",
+  "lastUpdated": "2026-12-25T16:59:25.149Z",
   "days": [
+    {
+      "date": "2026-12-25",
+      "stories": [
+        {
+          "title": "Artificial Intelligence Enters the Pope’s Christmas Homily",
+          "summary": "Artificial Intelligence Enters the Pope’s Christmas Homily La Voce di New York",
+          "category": "ai",
+          "source": "La Voce di New York",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3NxSlZIOE00M2liUEFQZHRjc2JIU3RiZjJsTTFOTXE5LW5QT21KNU1PM3VqQ2pNUzd2QkphckdfVWxYNnpteFJUOVNaZ3NQeHk5UmpqU3AyRktTUEpyeHB4TlpjS2lXM1BqaXJ1MjlwRzE0dy1UTUdCY2NlTmFvWjVrVUE2elJXYUJUZFYyQnNBTlBvMXU1OE9pT3FNNktGSEYxdzNhTmU?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 25, 2026"
+        },
+        {
+          "title": "BIO Releases Seven-Point Action Plan to Strengthen U.S. Biotechnology Sector",
+          "summary": "BIO Releases Seven-Point Action Plan to Strengthen U.S. Biotechnology Sector GeneOnline",
+          "category": "biotech",
+          "source": "GeneOnline",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ3k2VklkWUhLc3ZvVWM0UjZsOTViYjRWLTZQV3VXdXEwNFlLcjJwMkVQSU9CWFVwMkF5ZWVsR3BWUWt2a1ZMNkNWV0dteEQwcHdjdnlicExZRTJlR3Y4SHJIUEczMWwzOFlqaUROVl9oQVI1ZWFhRVhybzJkQTAwd1dtMlRNdUJFTmpSNE4zMWhPQWdwQVUwQnphblRyM3BFMThoVlVB?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 25, 2026"
+        },
+        {
+          "title": "Turkish technology group Altinay Group to unveil humanoid robot in 2027",
+          "summary": "Turkish technology group Altinay Group to unveil humanoid robot in 2027 A News",
+          "category": "robotics",
+          "source": "A News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUdRVjVSbXRKSTJaWDdZWjdxcUQ3b05rQjNuRzZQSXhqSmwtbmV0ZWliZUdocGl6N05NQ3o4VzN4blJTS0dFamowLXQyV3lXWHJhTWs0YjdsbG0xdmZ4aUphVkdVakxqaWRjSTllNVhZYkJxa1NKYV9yZzNLYlZDT3p1VTMxOHU0VDNDdkU4Mjk2Q0NrRWEzbWdPbUI3eXlVR0RGMFdTZGYxUW9NUGRsdWQyWdIBuAFBVV95cUxNQmdnMlhCMU8yTmkzRUtlZk4wSUxzbDRyN3F4NTY1ZXo3SHE2SndaVldoTUR1R0d0WTdkbDBUSGI3MHZzYTdpRHJsSUlrRG5rVnN4ejVYLWNhaFdyUEJHb0lLcFExZUV3WFduem84ZVVkVl9QUl9PTjBJcmhVemRxVllrYXdhZDBrSkRGSE1pdXhtWHZxVDNRN0I4NUZ3UDhBTW1xM2xuSEJFVkJWNDhDVHE3OEFtNV9j?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 25, 2026"
+        },
+        {
+          "title": "3 Key Takeaways Investors Should Know About Alpha and Omega Semiconductor Stock",
+          "summary": "3 Key Takeaways Investors Should Know About Alpha and Omega Semiconductor Stock The Motley Fool",
+          "category": "frontier",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXZ5Ri1tY1BUSkRVam9jX3pndzhXSENIZXpXVkpsZjhKcEpkR3g5dHBLSER3UHRkQjBTMVlWMTBCR0dZMDhrc1VqSWREM1lha3NPdHBJbU84Vm1CNEg5OHR5NmVPLVFzdlQxd3lVR0g2UnZkMkJSRFRlZFExWEF5TkxPbzFxY0VvclM2andIWF9KT1BRd21ZUEpfNUczSm1sZlNpQkZuUDdCVjFOTHAtU3doRWpDYUZqQXMxSVU2b0FoWU1mOUtwZGpvZw?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 25, 2026"
+        },
+        {
+          "title": "XRP Price Outlook as Ripple Accelerates Quantum Security Upgrade",
+          "summary": "XRP Price Outlook as Ripple Accelerates Quantum Security Upgrade Cryptonews.net",
+          "category": "frontier",
+          "source": "Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5M0lUeFUtaXU4Q1k0eFBwN2dhNTFHMGd0R1VJbEhwYlFCdWUweEthUG9RN3JqbWs5VzJEc2NHZW1IaDJiYklLdl9PYmd3Wmd6N28yR01felZxZVk?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 25, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "stories": [
