@@ -1,6 +1,56 @@
 {
-  "lastUpdated": "2026-12-30T17:24:57.556Z",
+  "lastUpdated": "2026-12-31T17:40:03.638Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "stories": [
+        {
+          "title": "DeepSeek trains AI model using Huawei, Nvidia chips",
+          "summary": "DeepSeek trains AI model using Huawei, Nvidia chips New Age BD",
+          "category": "ai",
+          "source": "New Age BD",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 31, 2026"
+        },
+        {
+          "title": "CRISPR Medicine Review Maps Delivery Advances and Translation Gaps",
+          "summary": "CRISPR Medicine Review Maps Delivery Advances and Translation Gaps Bioengineer.org",
+          "category": "biotech",
+          "source": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzJTNy13MzRGa2poLVd1TF8ycG5RbG1fMWVXUk9hOXVVQkdhRzRHeU5ZR2JzS3pnUlZsTXZyaGxxeHRZQjVOYUxFQVZ0bkNVcjA2eFV1ZUwzYmJ3S1ZEWVVNOEsxR0J0dkh2MDFjOHl0cDVMRE9pS1pzc2JOSThuazcyNkM2RmItejdGYmhCbmNkOHNwb0E?oc=5",
+          "image": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 31, 2026"
+        },
+        {
+          "title": "Tesla Unveils Optimus Gen 3 With Fully Autonomous Demonstrations [Video]",
+          "summary": "Tesla Unveils Optimus Gen 3 With Fully Autonomous Demonstrations [Video] Drive Tesla Canada",
+          "category": "robotics",
+          "source": "Drive Tesla Canada",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tSmFiamJ2MXUwY0gtYXlFb0l2eklBdFRfUWZPZ2h5dmVIclhqUmZBVkZpNnVFS1VIR3ZRVE52Y0REcDRYcDJyZ2txQnVPY2JNcWJuVGZjeXo4N1NKUmtPcEtnTQ?oc=5",
+          "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 31, 2026"
+        },
+        {
+          "title": "Post-quantum encryption gets White House backing as Hassett flags cybersecurity costs",
+          "summary": "Post-quantum encryption gets White House backing as Hassett flags cybersecurity costs Crypto News",
+          "category": "frontier",
+          "source": "Crypto News",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TSEtzZ01MUmhiRFB6aWdNdklYZllqa2I5QXh4U29ZbHBmUTNrLTBLR0E0VmVKclc3N21pem5SOWhfRjhrMXZERGpaV19ZU1lYMjQ1UlNrbG9FcTVvS1F5Y2RLYWpCSC04MDdfc1A0UUdxZw?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 31, 2026"
+        },
+        {
+          "title": "Congruity360 launches qSIGHT for quantum migration",
+          "summary": "Congruity360 launches qSIGHT for quantum migration SecurityBrief New Zealand",
+          "category": "frontier",
+          "source": "SecurityBrief New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0Y5REU3RmNFQnVsWmNIdW9WLTRFNS1DcDJ1NTdQYzlteXRCVG4teThRTXg2MFdLbXY4QTVNRk1hNVoxajhacTZjTHByZnNxSWVJdlNKMFZ0cTVKRTlsc0VXS2V4Yk9ibjNKV1NONkN2N1NJcGQ5QjhpMzN5d3FJbUN2YmlDVDJhbURrSw?oc=5",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+          "publishedAt": "Dec 31, 2026"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "stories": [
